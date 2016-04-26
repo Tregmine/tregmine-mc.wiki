@@ -4,7 +4,6 @@ This page contains the features for each command, including the syntax and requi
 This command sends a message to all online players that describes you doing an action.
 * Aliases: /me
 ***
-
 `/afk`
 This command flags you as away-from-keyboard
 ***
