@@ -1,5 +1,6 @@
 This page contains the features for each command, including the syntax and required permission level, if any.
 ***
+
 `/action <message>`
 This command sends a message to all online players that describes you doing an action.
 * Aliases: /me
