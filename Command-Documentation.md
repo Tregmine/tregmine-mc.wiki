@@ -217,3 +217,66 @@ This command allows admins and coders to teleport players to themselves.
 ***
 `/support <message>`
 This command allows players to send support requests to the Tregmine e-mail.
+***
+`/tp <player>`
+This command allows donators and up to teleport to other players.
+***
+`/tpshield <on|off>`
+This command allows admins to block teleports from other users.
+***
+`/tpto <x> <y> <z>`
+This command allows donators and up to teleport to designated coordinates.
+***
+`/time <day|night|normal>`
+This command allows donators and up to change how the time appears to them.
+***
+`/tps`
+This command allows players to get the TPS of the server.
+***
+`/trade`
+This command allows players to initialize a trade with other players.
+***
+`/update`
+This command allows players to view the changelog for the latest version.
+***
+`/vanilla`
+This command allows donators and up to switch to the vanilla world, and vice versa, if enabled.
+***
+`/vanish <on|off>`
+This command allows admins to become invisible to the server.
+***
+`/wallet <tell|balance|donate|give> <player> <amount>`
+This command allows players to interact with the wallet system.
+***
+`/warn <hard|soft> <player> <message>`
+This command allows staff to issue warnings to players.
+***
+`/warp <warp>`
+This command allows players to go to warps.
+***
+`/watchchunks <on|off>`
+This command allows players to watch chunkloading
+***
+`/weather <downfall|clear>`
+This command allows donators and up to change how weather is seen for them.
+***
+`/webkick <player>`
+This command allows staff to kick players from the web chat.
+***
+`/who <player>`
+This command provides information on a player.
+***
+`/zone <option>`
+This command allows players to interact with a zone; Options are below:
+           /zone create <name> <owner> \
+           /zone delete <name> \
+           /zone adduser <name> <player> <perm> \
+           /zone deluser <name> <player> \
+           /zone entermsg <zone> <message> \
+           /zone exitmsg <zone> <message> \
+           /zone pvp <zone> <true/false> \
+           /zone hostiles <zone> <true/false> \
+           /zone enter <zone> <true/false> \
+           /zone place <zone> <true/false> \
+           /zone destroy <zone> <true/false> \
+           /zone info <name> [perm]
