@@ -195,7 +195,6 @@ This command allows coders and admins to send players to other worlds.
 ***
 `/setbiome <biome>`
 This command allows builders and admins to set the biome of a selection.
-* The available biomes are as follows:
 `Beach, Desert, Desert_Hills, Extreme_Hills, Forest, Forest_Hills Frozen_Ocean, Frozen_River, Hell, Ice_Mountains, Ice_Plains Jungle, Jungle_Hills, Mushroom, Mushroom_Shore, Ocean, Plains River, Sky, Small_Mountains, Swampland, Taiga, Taiga_Hills`
 ***
 `/skipmentor <player>`
